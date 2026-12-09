@@ -76,6 +76,12 @@ The institute requires exactly seven computer cases. The odd number is intention
 
 ---
 
+## MEMO-HOUSING-001: The Aberdeen Computational Housing Crisis
+
+See [MEMO-HOUSING-001.md](MEMO-HOUSING-001.md). The hardware is free. Its accommodation is becoming expensive.
+
+---
+
 ## Contributions
 
 New memos, forms, and documented absurdities are welcome.
